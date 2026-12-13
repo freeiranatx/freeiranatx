@@ -423,6 +423,84 @@
       color: var(--text);
     }
 
+    /* Diaspora & Global Threat Section */
+    .split-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+
+    .pillar-column {
+      background: var(--bg-elevated);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem;
+    }
+
+    .pillar-header {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+      padding-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .pillar-badge {
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 0.25rem 0.65rem;
+      border-radius: 6px;
+      background: var(--amber-soft);
+      color: var(--amber);
+    }
+
+    .pillar-badge.danger {
+      background: var(--crimson-soft);
+      color: var(--crimson);
+    }
+
+    .reason-item {
+      margin-bottom: 1.25rem;
+      padding-bottom: 1.25rem;
+      border-bottom: 1px solid rgba(40, 48, 66, 0.5);
+    }
+
+    .reason-item:last-child {
+      margin-bottom: 0;
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+
+    .reason-item h4 {
+      font-size: 1.02rem;
+      color: var(--text);
+      margin-bottom: 0.35rem;
+    }
+
+    .reason-item p {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+    }
+
+    .context-banner {
+      margin-top: 1.75rem;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--amber);
+      border-radius: 0 var(--radius) var(--radius) 0;
+      padding: 1.35rem 1.5rem;
+      font-size: 0.94rem;
+      color: var(--text-muted);
+    }
+
+    .context-banner strong {
+      color: var(--text);
+    }
+
     /* Data Bar Chart */
     .chart-card {
       background: var(--bg-card);
@@ -501,7 +579,8 @@
     @media (max-width: 860px) {
       .hero-grid,
       .timeline-wrapper,
-      .tab-panel.active {
+      .tab-panel.active,
+      .split-grid {
         grid-template-columns: 1fr;
       }
       .nav-links {
@@ -524,6 +603,7 @@
         <li><a href="#jan-2026">Jan 8–9, 2026</a></li>
         <li><a href="#methods">How People Were Killed</a></li>
         <li><a href="#data">Documented Toll</a></li>
+        <li><a href="#diaspora-stance">Diaspora &amp; Global Security</a></li>
       </ul>
     </div>
   </nav>
@@ -540,7 +620,7 @@
           </p>
           <div class="hero-actions">
             <a href="#jan-2026" class="btn btn-primary">Explore Jan 8–9 Timeline</a>
-            <a href="#human-rights" class="btn btn-secondary">Why Rights Are Denied</a>
+            <a href="#diaspora-stance" class="btn btn-secondary">Diaspora &amp; Free World Security</a>
           </div>
         </div>
 
@@ -871,6 +951,109 @@
           </div>
           <div class="bar-note">Reports citing Iranian health officials and morgue staff for protest-related deaths registered on Jan 8–9.</div>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section 5: Diaspora Stance & Threat to the Free World -->
+  <section id="diaspora-stance">
+    <div class="container">
+      <span class="section-tag">Geopolitics &amp; Accountability</span>
+      <h2>Why Many in the Iranian Diaspora Support Military Action—And the Threat to the Free World</h2>
+      <p class="lead">
+        Following the January 2026 massacres and the U.S.–Israeli strikes against the Islamic Republic, large segments of the Iranian diaspora argued that neutralizing the regime's military and security apparatus is essential both to liberate Iran and to protect global democracy.
+      </p>
+
+      <div class="split-grid reveal">
+        <!-- Left Column: Diaspora Reasons -->
+        <div class="pillar-column">
+          <div class="pillar-header">
+            <span class="pillar-badge">Diaspora Perspective</span>
+            <h3>Why Exiled Iranians Back Strikes on the Regime</h3>
+          </div>
+
+          <div class="reason-item">
+            <h4>1. Exhaustion of Peaceful Domestic Change</h4>
+            <p>
+              After decades of crushed uprisings—culminating in the January 2026 slaughter of tens of thousands of unarmed protesters—many concluded that civilians cannot defeat a heavily militarized state alone without external force weakening its repressive machinery.
+            </p>
+          </div>
+
+          <div class="reason-item">
+            <h4>2. Dismantling the IRGC &amp; Command Apparatus</h4>
+            <p>
+              Targeted strikes against senior Islamic Revolutionary Guard Corps (IRGC) commanders, intelligence hubs, and regime leadership are viewed as the most direct way to break the chain of command responsible for mass executions and street massacres.
+            </p>
+          </div>
+
+          <div class="reason-item">
+            <h4>3. Ending 47 Years of Exile &amp; Theocratic Rule</h4>
+            <p>
+              For millions forced abroad since 1979 by political and religious persecution, removing the clerical establishment's monopoly on force represents the only viable path toward a secular, democratic Iran and the right to return home safely.
+            </p>
+          </div>
+
+          <div class="reason-item">
+            <h4>4. Holding the Regime Accountable for Provoking War</h4>
+            <p>
+              Supporters emphasize that the Islamic Republic brought conflict upon Iran through decades of nuclear brinkmanship, ballistic missile proliferation, and state-sponsored terror—and that Western diplomatic appeasement repeatedly failed to stop domestic atrocities.
+            </p>
+          </div>
+
+          <div class="reason-item">
+            <h4>5. Restoring Historical Alliances &amp; Regional Peace</h4>
+            <p>
+              Many in the diaspora—including secular democrats, monarchists, and Iranian Jewish communities—view the regime as an ideological occupier that hijacked Iran and turned natural regional partners like Israel and Western democracies into adversaries.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right Column: Danger to the Free World -->
+        <div class="pillar-column">
+          <div class="pillar-header">
+            <span class="pillar-badge danger">Global Security Threat</span>
+            <h3>Danger of the Islamic Republic to the Free World</h3>
+          </div>
+
+          <div class="reason-item">
+            <h4>1. Nuclear Proliferation &amp; Ballistic Missiles</h4>
+            <p>
+              By enriching uranium to near-weapons-grade levels while developing long-range ballistic missiles capable of reaching Europe and beyond, the regime poses an existential nuclear blackmail threat to international peace.
+            </p>
+          </div>
+
+          <div class="reason-item">
+            <h4>2. Global Terrorism &amp; Proxy Warfare</h4>
+            <p>
+              Through its "Axis of Resistance"—funding and arming Hezbollah, Hamas, the Houthis, and regional militias—the IRGC destabilizes the Middle East, attacks civilian shipping lanes in the Red Sea, and threatens global energy and trade routes.
+            </p>
+          </div>
+
+          <div class="reason-item">
+            <h4>3. Transnational Assassinations &amp; Hostage Diplomacy</h4>
+            <p>
+              The regime actively exports repression onto democratic soil—plotting kidnappings and assassinations of journalists, dissidents, and former officials in the United States and Europe while arbitrarily detaining dual nationals as geopolitical bargaining chips.
+            </p>
+          </div>
+
+          <div class="reason-item">
+            <h4>4. Arming Authoritarian Wars in Europe</h4>
+            <p>
+              By supplying thousands of Shahed attack drones, ballistic missiles, and munitions to Russia for its invasion of Ukraine, the Islamic Republic directly fuels war in Europe and strengthens an anti-democratic axis alongside Moscow, Beijing, and Pyongyang.
+            </p>
+          </div>
+
+          <div class="reason-item">
+            <h4>5. Cyber Warfare &amp; Ideological Subversion</h4>
+            <p>
+              State-backed Iranian cyber units routinely target critical infrastructure, hospitals, financial networks, and election systems across Western democracies, seeking to sow division and undermine democratic institutions worldwide.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="context-banner reveal">
+        <strong>Note on Diaspora Perspectives:</strong> While a vocal majority of anti-regime activists abroad view targeted strikes on IRGC and regime infrastructure as a necessary catalyst for liberation and global security, the diaspora also includes voices who express deep concern over civilian safety, critical infrastructure damage, and ensuring that Iran's post-regime transition leads directly to free, democratic elections.
       </div>
     </div>
   </section>
